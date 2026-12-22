@@ -75,7 +75,8 @@ Um clone do X com feed, perfis, seguidores, mensagens diretas e tema escuro, sem
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucashon&layout=donut&langs_count=6&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&custom_title=Linguagens%20mais%20usadas" height="190" alt="Linguagens mais usadas" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" height="170" alt="Repositórios por linguagem" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="170" alt="Linguagens com mais commits" />
 </p>
 
 <p align="center">
