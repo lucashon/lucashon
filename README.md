@@ -1,7 +1,7 @@
 <h1 align="left">Lucas Honorio</h1>
 
 <p align="left">
-  Desenvolvedor Full Stack no <b>SENAI Alagoas</b> · Maceió, AL
+  Desenvolvedor Full Stack · Time de Soluções Digitais
 </p>
 
 <p align="left">
@@ -12,46 +12,41 @@
 ```ts
 const lucas = {
   role:      "Full Stack Developer",
-  company:   "SENAI Alagoas",
+  team:      "Soluções Digitais",
   stack:     ["Angular", "NestJS", "Laravel", "TypeScript"],
-  focus:     ["produto em produção", "testes automatizados", "IA aplicada ao dev"],
+  exploring: ["agentes de IA no fluxo de dev", "arquitetura de microsserviços"],
   education: "Sistemas de Informação · IFAL",
-  openTo:    "oportunidades como dev Full Stack",
+  location:  "Maceió, AL",
 };
 ```
 
-### O que eu faço
+Gosto de trabalhar no sistema inteiro: da tela que o usuário vê até a API, o banco e o pipeline que coloca tudo no ar. Hoje passo a maior parte do tempo entre Angular e NestJS, em sistemas que estão em produção e são usados todo dia.
 
-Desenvolvo e mantenho **6 sistemas do SENAI em produção**: uma plataforma de cursos em microsserviços e sistemas de gestão usados por escolas e empresas da indústria. Trabalho de ponta a ponta, do front em Angular às APIs em NestJS e Laravel, passando por banco, filas e pipeline.
+Ultimamente ando bem interessado em como a IA muda o jeito de desenvolver. Venho criando agentes que cuidam da parte repetitiva do trabalho, como revisar se uma demanda está pronta, quebrar em tasks e estimar esforço, para sobrar mais tempo para o que importa: escrever código bom.
 
-- Corrigi **20 bugs** na migração MySQL → PostgreSQL da Maturidade Digital, com **556 testes** passando entre API e front
-- Atuo na correção de vulnerabilidades apontadas pelo **Snyk** e no planejamento de upgrades (Angular 19 → 20, NestJS 10 → 11)
-- Escrevo testes unitários e E2E com **Jest** e **Cypress**, e atendo hotfixes e chamados em produção
-- Criei **agentes de IA** que automatizam o fluxo do time no Azure DevOps: validam se uma demanda está pronta, fazem o refinamento técnico, estimam esforço e criam as tasks
+### Coisas que construí
+
+**[Inclusion Map](https://github.com/lucashon/InclusionMap)** · uma plataforma open source para prefeituras mapearem as necessidades de acessibilidade de pessoas com deficiência e usarem esses dados para criar políticas públicas.
+
+**Controle Financeiro** · gestão de finanças da casa, com regras de negócio no servidor e relatórios de receitas, despesas e saldo. Feito com .NET 8 e React.
+
+**X Clone** · um clone do X com feed, perfis, seguidores, mensagens diretas e tema escuro, todo em JavaScript puro.
 
 ### Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=angular,ts,js,react,nestjs,nodejs,laravel,php,dotnet,cs&theme=dark" alt="Linguagens e frameworks" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,rabbitmq,kafka,docker,azure,git,jest,cypress&theme=dark" alt="Infra, dados e testes" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,rabbitmq,kafka,docker,azure,git,jest,cypress&theme=dark" alt="Dados, infra e testes" />
 </p>
 
-### Projetos
+<br/>
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [**Inclusion Map**](https://github.com/lucashon/InclusionMap) | Plataforma open source para prefeituras mapearem as necessidades de acessibilidade de pessoas com deficiência | Node.js · Express · Handlebars · Docker |
-| **Controle Financeiro** | Gestão financeira residencial com regras de negócio no servidor e relatórios de receitas, despesas e saldo | .NET 8 · C# · React · TypeScript |
-| **X Clone** | Clone do X com feed, perfis, seguidores, mensagens diretas e tema escuro, sem backend | JavaScript · Bootstrap 5 |
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lucashon&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&rank_icon=github" height="170" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucashon&layout=donut&langs_count=6&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9" height="170" alt="Linguagens mais usadas" />
+</p>
 
-### Formação
-
-**Sistemas de Informação**, IFAL · 2025 – 2028<br/>
-**Técnico em Informática para Internet**, Sesi/Senai · 2022 – 2023
-
----
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucashon&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" height="150" alt="Linguagens mais usadas" />
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lucashon&bg_color=00000000&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true&custom_title=Contribuições" alt="Gráfico de contribuições" />
 </p>
