@@ -24,14 +24,6 @@ Gosto de trabalhar no sistema inteiro: da tela que o usuário vê até a API, o 
 
 Ultimamente ando bem interessado em como a IA muda o jeito de desenvolver. Venho criando agentes que cuidam da parte repetitiva do trabalho, como revisar se uma demanda está pronta, quebrar em tasks e estimar esforço, para sobrar mais tempo para o que importa: escrever código bom.
 
-### Coisas que construí
-
-**[Inclusion Map](https://github.com/lucashon/InclusionMap)** · uma plataforma open source para prefeituras mapearem as necessidades de acessibilidade de pessoas com deficiência e usarem esses dados para criar políticas públicas.
-
-**Controle Financeiro** · gestão de finanças da casa, com regras de negócio no servidor e relatórios de receitas, despesas e saldo. Feito com .NET 8 e React.
-
-**X Clone** · um clone do X com feed, perfis, seguidores, mensagens diretas e tema escuro, todo em JavaScript puro.
-
 ### Stack
 
 <p align="left">
@@ -40,13 +32,56 @@ Ultimamente ando bem interessado em como a IA muda o jeito de desenvolver. Venho
   <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,rabbitmq,kafka,docker,azure,git,jest,cypress&theme=dark" alt="Dados, infra e testes" />
 </p>
 
+### Coisas que construí
+
+#### Clube Página 082 &nbsp;`em construção`
+
+> Toda leitura fica melhor quando tem com quem conversar depois.
+
+O site do meu clube do livro: um lugar para acompanhar a leitura do mês, guardar o que o grupo já leu e manter a conversa viva entre um encontro e outro. O front está pronto e estou finalizando o back-end.
+
 <br/>
 
+#### [Inclusion Map](https://github.com/lucashon/InclusionMap)
+
+> Ninguém planeja bem uma cidade que não consegue enxergar.
+
+Uma plataforma open source para prefeituras: as pessoas com deficiência contam quais barreiras encontram no dia a dia, e a gestão pública ganha dados reais para decidir onde agir primeiro.
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,bootstrap,docker&theme=dark" height="28" alt="Node.js, Express, Bootstrap, Docker" />
+
+<br/>
+
+#### Controle Financeiro
+
+> Saber para onde o dinheiro vai é o primeiro passo para ele parar de sumir.
+
+Organiza as finanças da casa por morador, com regras de negócio validadas no servidor e relatórios de receitas, despesas e saldo, individuais e da casa toda.
+
+<img src="https://skillicons.dev/icons?i=dotnet,cs,react,ts&theme=dark" height="28" alt=".NET, C#, React, TypeScript" />
+
+<br/>
+
+#### X Clone
+
+> Dá para fazer muita coisa só com o navegador.
+
+Um clone do X com feed, perfis, seguidores, mensagens diretas e tema escuro, sem nenhum backend: tudo roda no navegador.
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" height="28" alt="HTML, CSS, JavaScript, Bootstrap" />
+
+<br/>
+
+### Atividade
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lucashon&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&rank_icon=github" height="170" alt="Estatísticas do GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucashon&layout=donut&langs_count=6&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9" height="170" alt="Linguagens mais usadas" />
+  <img src="https://streak-stats.demolab.com?user=lucashon&locale=pt_BR&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="Sequência de contribuições" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lucashon&bg_color=00000000&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true&custom_title=Contribuições" alt="Gráfico de contribuições" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucashon/lucashon/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucashon/lucashon/output/github-snake.svg" />
+    <img alt="Contribuições do último ano" src="https://raw.githubusercontent.com/lucashon/lucashon/output/github-snake.svg" />
+  </picture>
 </p>
