@@ -1,101 +1,57 @@
-<div align="center">
-  <h1>
-    <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="35" /> 
-    Oi, tudo bem? Eu sou o <a href="https://www.linkedin.com/in/lucas-honorio-40a624295/" target="_blank">Lucas Honorio</a>
-  </h1>
-  <p><strong>Desenvolvedor Full Stack | Web, Cloud & Qualidade de Código</strong></p>
-  
-  <img src="https://img.shields.io/badge/IFAL-Sistemas%20de%20Informa%C3%A7%C3%A3o%20(4%C2%BA%20per.)-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20GCP-007ACC?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Location-Macei%C3%B3%2C%20AL-orange?style=for-the-badge" />
-</div>
+<h1 align="left">Lucas Honorio</h1>
 
-<br>
+<p align="left">
+  Desenvolvedor Full Stack no <b>SENAI Alagoas</b> · Maceió, AL
+</p>
 
-## 🚀 Sobre Mim
+<p align="left">
+  <a href="https://www.linkedin.com/in/lucas-honorio-40a624295/"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/lucashon"><img src="https://img.shields.io/badge/GitHub-0A0A0A?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-Desenvolvedor Full Stack com atuação em desenvolvimento, sustentação e modernização de aplicações web no **SENAI**, além de formação técnica em Informática para Internet (**Sesi/Senai**) e graduação em Sistemas de Informação (**IFAL**).
+```ts
+const lucas = {
+  role:      "Full Stack Developer",
+  company:   "SENAI Alagoas",
+  stack:     ["Angular", "NestJS", "Laravel", "TypeScript"],
+  focus:     ["produto em produção", "testes automatizados", "IA aplicada ao dev"],
+  education: "Sistemas de Informação · IFAL",
+  openTo:    "oportunidades como dev Full Stack",
+};
+```
 
-Tenho experiência prática na integração entre front-end e back-end, migração de projetos legados para o **Google Cloud Platform (GCP)**, criação de testes unitários e de integração, diagnóstico de bugs em produção e apoio em rotinas com **Docker** e metodologias ágeis (**Scrum / Kanban**).
+### O que eu faço
 
----
+Desenvolvo e mantenho **6 sistemas do SENAI em produção**: uma plataforma de cursos em microsserviços e sistemas de gestão usados por escolas e empresas da indústria. Trabalho de ponta a ponta, do front em Angular às APIs em NestJS e Laravel, passando por banco, filas e pipeline.
 
-## 🛠️ Stack Tecnológica
+- Corrigi **20 bugs** na migração MySQL → PostgreSQL da Maturidade Digital, com **556 testes** passando entre API e front
+- Atuo na correção de vulnerabilidades apontadas pelo **Snyk** e no planejamento de upgrades (Angular 19 → 20, NestJS 10 → 11)
+- Escrevo testes unitários e E2E com **Jest** e **Cypress**, e atendo hotfixes e chamados em produção
+- Criei **agentes de IA** que automatizam o fluxo do time no Azure DevOps: validam se uma demanda está pronta, fazem o refinamento técnico, estimam esforço e criam as tasks
 
-### ⚡ Backend, Cloud & Banco de Dados
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" title="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="40" title="NestJS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" title="PHP" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" title="Laravel" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" title="C# / .NET" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" title="MySQL / Sequelize" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" title="Google Cloud Platform (GCP)" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" title="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" title="Git / GitHub" />
-</div>
+### Stack
 
-### 🎨 Frontend & Testes
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" title="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" title="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" title="Angular" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" title="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" title="Bootstrap" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="40" title="Jest" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jasmine/jasmine-original.svg" height="40" title="Jasmine" />
-</div>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,react,nestjs,nodejs,laravel,php,dotnet,cs&theme=dark" alt="Linguagens e frameworks" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,rabbitmq,kafka,docker,azure,git,jest,cypress&theme=dark" alt="Infra, dados e testes" />
+</p>
 
----
+### Projetos
 
-## 💼 Destaques de Experiência & Projetos
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**Inclusion Map**](https://github.com/lucashon/InclusionMap) | Plataforma open source para prefeituras mapearem as necessidades de acessibilidade de pessoas com deficiência | Node.js · Express · Handlebars · Docker |
+| **Controle Financeiro** | Gestão financeira residencial com regras de negócio no servidor e relatórios de receitas, despesas e saldo | .NET 8 · C# · React · TypeScript |
+| **X Clone** | Clone do X com feed, perfis, seguidores, mensagens diretas e tema escuro, sem backend | JavaScript · Bootstrap 5 |
 
-- **SENAI — Desenvolvedor Web Full Stack:** Participação na migração de aplicações legadas para **GCP**, testes unitários e de integração (**Jest**, **Jasmine**, **PHPUnit/Laravel**), correção de bugs em produção, **MySQL**, **NestJS**, **Docker** e ritos ágeis.
-- **Sistema de Controle Financeiro:** Aplicação web full stack em **Node.js** (MVC), CRUD de transações, categorias, dashboard e persistência em JSON com **Bootstrap** e **Handlebars**.
-- **InclusionMap:** Sistema web para mapeamento e gestão de barreiras de acessibilidade urbana com fluxo de acompanhamento municipal, construído com **HTML5**, **CSS3** e **JavaScript**.
+### Formação
+
+**Sistemas de Informação**, IFAL · 2025 – 2028<br/>
+**Técnico em Informática para Internet**, Sesi/Senai · 2022 – 2023
 
 ---
 
-## 🎓 Formação
-
-- **Bacharelado em Sistemas de Informação** — IFAL *(4º período)*
-- **Técnico em Informática para Internet** — Sesi/Senai *(2022–2023)*
-- **Ensino Médio** — Sesi *(2023)*
-
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <a href="https://github.com/lucashon">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=lucashon&show_icons=true&theme=holi&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" height="170" />
-  </a>
-  <a href="https://github.com/lucashon">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucashon&layout=compact&theme=holi&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
-  </a>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lucashon&theme=holi&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-## 📫 Vamos nos conectar?
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/lucas-honorio-40a624295/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a> 
-  <a href="mailto:lucas.honorio2916@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</div>
-
-<br>
-
-<p align="center">
-  <em>"Comprometido com a excelência técnica e a entrega de valor através de código limpo."</em>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucashon&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" height="150" alt="Linguagens mais usadas" />
 </p>
